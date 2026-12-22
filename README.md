@@ -66,8 +66,8 @@ You can run a transform from a terminal. It prints the XML that Maltego reads:
 
 ```bash
 export IPWHO_API_KEY="your-key"
-python project.py local ipwholocation 8.8.8.8
-python project.py local ipwhonetwork 8.8.8.8
+python project.py local ipwholocation 76.102.11.203
+python project.py local ipwhonetwork 76.102.11.203
 ```
 
 Run the tests (they need no key and no network):
