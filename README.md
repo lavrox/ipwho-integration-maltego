@@ -93,6 +93,7 @@ python -m pytest
 
 - Each run of a transform makes at most one API request, which counts against your plan. Skipped addresses and a missing key make none.
 - These transforms are made by [IPWho.org](https://www.ipwho.org). They are not made or endorsed by Maltego Technologies.
+- Install guide on ipwho.org: [ipwho.org/docs/api/maltego](https://www.ipwho.org/docs/api/maltego).
 - API reference: [ipwho.org/docs](https://www.ipwho.org/docs).
 
 ## Licence
